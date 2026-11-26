@@ -1,0 +1,6 @@
+{
+  "name": "InverterLab — Simulador de Inversor de Frequência",
+  "description": "Laboratório virtual gratuito no navegador para montar circuitos com simbologia NBR/IEC, parametrizar a IHM do inversor e simular motores trifásicos em tempo real.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
